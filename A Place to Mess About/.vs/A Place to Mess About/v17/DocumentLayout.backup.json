@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D01396DD-438E-2230-F254-DDEC00699496}|Assembly-CSharp.csproj|C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\assets\\scripts\\playerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01396DD-438E-2230-F254-DDEC00699496}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D01396DD-438E-2230-F254-DDEC00699496}|Assembly-CSharp.csproj|c:\\users\\edwin\\documents\\unity\\a place to mess about\\assets\\scripts\\cameramovementscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D01396DD-438E-2230-F254-DDEC00699496}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameramovementscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CameraMovementScript.cs",
+              "DocumentMoniker": "C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\Assets\\Scripts\\CameraMovementScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraMovementScript.cs",
+              "ToolTip": "C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\Assets\\Scripts\\CameraMovementScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraMovementScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:31:27.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerScript.cs",
+              "DocumentMoniker": "C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\Assets\\Scripts\\PlayerScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerScript.cs",
+              "ToolTip": "C:\\Users\\Edwin\\Documents\\Unity\\A Place to Mess About\\Assets\\Scripts\\PlayerScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T16:47:36.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
